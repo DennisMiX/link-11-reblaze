@@ -2,6 +2,7 @@ down-site-logs
 incident-report
 screenshots
 joomla-system-information
+email-coms/
 
 # Joomla secrets (DB credentials, secret key) — never track regardless of location
 configuration.php
